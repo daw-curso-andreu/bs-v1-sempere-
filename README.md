@@ -56,7 +56,7 @@ app/src/
     ├── Carta.vue        Array de productos; genera un Producto por elemento con v-for
     ├── Producto.vue     Tarjeta de un producto (recibe `producto` por props)
     ├── Horario.vue      Tabla de horarios con table-striped
-    ├── Contacto.vue     Dirección y mapa (pendiente)
+    ├── Contacto.vue     Dirección, teléfono, email y mapa incrustado (iframe)
     └── PieDePagina.vue  Pie de página (pendiente)
 ```
 
@@ -73,5 +73,6 @@ Parte del código se ha desarrollado con ayuda de **Claude Code** (Anthropic), r
 - `Carrusel.vue` y las imágenes SVG de relleno.
 - `Carta.vue` y `Producto.vue`: productos de ejemplo, props y badges.
 - `Horario.vue`: tabla de horarios con datos de ejemplo.
+- `Contacto.vue`: dirección de ejemplo y mapa incrustado.
 - Este README.
 
