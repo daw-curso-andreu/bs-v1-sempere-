@@ -57,7 +57,7 @@ app/src/
     ├── Producto.vue     Tarjeta de un producto (recibe `producto` por props)
     ├── Horario.vue      Tabla de horarios con table-striped
     ├── Contacto.vue     Dirección, teléfono, email y mapa incrustado (iframe)
-    └── PieDePagina.vue  Pie de página (pendiente)
+    └── PieDePagina.vue  Pie con datos de contacto, redes y año calculado con JavaScript
 ```
 
 - **Paso de datos:** `Carta` recorre el array `productos` con `v-for` y `:key`, y pasa cada objeto a `Producto` mediante la prop `producto`.
@@ -74,5 +74,6 @@ Parte del código se ha desarrollado con ayuda de **Claude Code** (Anthropic), r
 - `Carta.vue` y `Producto.vue`: productos de ejemplo, props y badges.
 - `Horario.vue`: tabla de horarios con datos de ejemplo.
 - `Contacto.vue`: dirección de ejemplo y mapa incrustado.
+- `PieDePagina.vue`: pie de página con redes y año actual.
 - Este README.
 

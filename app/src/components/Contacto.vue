@@ -5,7 +5,6 @@ const contacto = {
   email: 'hola@cafedelbarrio.example',
 }
 
-// Mapa de OpenStreetMap incrustado (zona de ejemplo)
 const mapa =
   'https://www.openstreetmap.org/export/embed.html?bbox=-0.3830%2C39.4660%2C-0.3690%2C39.4740&layer=mapnik&marker=39.4699%2C-0.3763'
 </script>
