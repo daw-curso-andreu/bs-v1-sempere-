@@ -2,6 +2,8 @@
 defineProps({
   producto: { type: Object, required: true },
 })
+
+const formatoEuros = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' })
 </script>
 
 <template>
@@ -15,7 +17,7 @@ defineProps({
           <span v-if="producto.vegano" class="badge text-bg-success ms-1">Vegano</span>
         </h3>
         <p class="card-text">{{ producto.descripcion }}</p>
-        <p class="fw-bold fs-5 mt-auto mb-0">{{ producto.precio.toFixed(2) }} €</p>
+        <p class="fw-bold fs-5 mt-auto mb-0">{{ formatoEuros.format(producto.precio) }}</p>
       </div>
     </div>
   </div>

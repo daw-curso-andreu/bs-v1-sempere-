@@ -64,6 +64,11 @@ app/src/
 - **Rejilla responsive:** `col-12 col-md-6 col-lg-4 col-xl-3` da 1 producto por fila en móvil, 2 en tablet y 3-4 en escritorio.
 - **Badges:** `Producto` muestra "Nuevo" y "Vegano" con `v-if` según los datos de cada producto.
 
+## Ampliaciones realizadas
+
+- **Pestañas (`nav-tabs`)** para separar Bebidas, Dulces y Salados. La categoría activa se guarda en un `ref` y los productos se filtran con un `computed`.
+- **Precios con `Intl.NumberFormat`** en euros (`es-ES`), por ejemplo `1,50 €`.
+
 ## Uso de inteligencia artificial
 
 Parte del código se ha desarrollado con ayuda de **Claude Code** (Anthropic), revisándolo y probándolo paso a paso:
@@ -75,5 +80,6 @@ Parte del código se ha desarrollado con ayuda de **Claude Code** (Anthropic), r
 - `Horario.vue`: tabla de horarios con datos de ejemplo.
 - `Contacto.vue`: dirección de ejemplo y mapa incrustado.
 - `PieDePagina.vue`: pie de página con redes y año actual.
+- Ampliaciones: pestañas por categoría en `Carta.vue` y formato de precios en `Producto.vue`.
 - Este README.
 
